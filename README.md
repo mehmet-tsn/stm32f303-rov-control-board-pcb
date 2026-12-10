@@ -1,6 +1,6 @@
 # STM32F303 Motor Controller — Custom 2-Layer PCB Design
 
-A custom two-layer printed circuit board (PCB) designed in **Altium Designer** around the **STM32F303** ARM Cortex-M4 microcontroller for embedded motor control and peripheral interfacing. The repository includes the complete schematic sheet, PCB layout, custom schematic symbol and footprint libraries, and 2D/3D hardware renders.
+A complete two-layer printed circuit board (PCB) project designed in **Altium Designer** around the **STM32F303** ARM Cortex-M4 microcontroller for embedded motor control and peripheral interfacing. The repository includes the Altium project file, schematic sheet, PCB layout, custom symbol and footprint libraries, and 2D/3D hardware renders.
 
 ---
 
@@ -15,6 +15,7 @@ A custom two-layer printed circuit board (PCB) designed in **Altium Designer** a
 
 ```text
 stm32f303-motor-controller-pcb/
+├── stm32f303r.PrjPcb           # Master Altium Designer PCB project file
 ├── Sheet1_stm32f303.SchDoc     # Complete Altium schematic diagram
 ├── stm32f303().PcbDoc          # Two-layer PCB layout, routing & copper pours
 ├── Schlib1_stm32f303.SchLib    # Custom Altium schematic symbol library
@@ -52,7 +53,7 @@ stm32f303-motor-controller-pcb/
 
 ## Design Tools
 
-* **ECAD Software:** Altium Designer (Schematic Capture, 2-Layer PCB Layout, Custom Libraries, DRC)
+* **ECAD Software:** Altium Designer (Project Hierarchy, Schematic Capture, 2-Layer PCB Layout, Custom Libraries, DRC)
 * **Target MCU:** STMicroelectronics STM32F303 Series
 
 ---
