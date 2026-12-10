@@ -64,6 +64,3 @@ stm32f303-rov-control-board-pcb/
 **Mehmet Tosun**  
 Electronics and Communications Engineering — Yıldız Technical University  
 [LinkedIn](https://www.linkedin.com/in/mehmet-tosun-850849379)
-**Mehmet Tosun**  
-Electronics and Communications Engineering — Yıldız Technical University  
-[LinkedIn](https://www.linkedin.com/in/mehmet-tosun-850849379)
